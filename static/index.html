@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Similarity Checker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Text Similarity Checker</h1>
+      <p class="subtitle">Enter two pieces of text to compare the similarity of their embedding vectors.</p>
+
+      <div class="input-grid">
+        <div class="input-group">
+          <label for="text-one">First text</label>
+          <textarea
+            id="text-one"
+            placeholder="Type the first sentence here..."
+            rows="6"
+          ></textarea>
+        </div>
+
+        <div class="input-group">
+          <label for="text-two">Second text</label>
+          <textarea
+            id="text-two"
+            placeholder="Type the second sentence here..."
+            rows="6"
+          ></textarea>
+        </div>
+      </div>
+
+      <button id="compare-btn">Compare Similarity</button>
+
+      <section class="result-card">
+        <div class="result-header">
+          <h2>Similarity Score</h2>
+          <span id="score-badge" class="vector-size"></span>
+        </div>
+        <p id="status" class="status"></p>
+        <div id="result" class="score-output">Your similarity score will appear here.</div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
